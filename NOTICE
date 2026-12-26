@@ -1,0 +1,12 @@
+fvalnum-ts
+Copyright (c) 2026 Fordima Inc.
+
+The source code of this repository is licensed under the MIT License (see LICENSE).
+
+This SDK loads FvalNum Core, the validation engine developed in
+https://github.com/fomadev/fvalnum. FvalNum Core, including any compiled form
+of it (WebAssembly module or native library) shipped with or downloaded by this
+SDK, is licensed under the Fordima Public License (FPL), not under the MIT
+License. Its terms apply to that engine.
+
+The FvalNum name, logo and icon (assets/) identify the FvalNum project.
